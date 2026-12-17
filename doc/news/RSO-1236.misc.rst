@@ -1,1 +1,0 @@
-Updated the u and y band LEDs in LEDPRojector to M365L3 and M1100L1.

@@ -1,3 +1,13 @@
+v0.16.1 (2026-12-17)
+====================
+
+Other Changes and Additions
+---------------------------
+
+- Updated laser_turned_off config in TunableLaser to have the correct laser. (`RSO-994 <https://rubinobs.atlassian.net/browse/RSO-994>`_)
+- Updated the u and y band LEDs in LEDPRojector to M365L3 and M1100L1. (`RSO-1236 <https://rubinobs.atlassian.net/browse/RSO-1236>`_)
+
+
 v0.16.0 (2026-09-30)
 ====================
 
